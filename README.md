@@ -1,6 +1,14 @@
 # Kybertest
 
-https://github.com/ThomasHabets/kybertest
+<https://github.com/ThomasHabets/kybertest>
+
+# DEPRECATED: Use `age` instead for your post-quantum file encryption needs
+
+Now that [age](https://github.com/FiloSottile/age) has post-quantum support,
+there's no need to use this ugly code anymore.
+
+Just make sure you use at least age version 1.4, which will warn about non-PQ
+keys.
 
 ## What is it
 
